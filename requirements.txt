@@ -1,0 +1,12 @@
+torch
+librosa
+soundfile
+scipy
+pandas
+scikit-learn
+accelerate
+matplotlib
+tqdm
+huggingface_hub
+wandb
+speechbrain
