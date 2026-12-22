@@ -6,6 +6,7 @@ https://github.com/NVIDIA/tacotron2/tree/master
 https://github.com/priyammaz/PyTorch-Adventures/tree/main/PyTorch%20for%20Audio/Tacotron2
 https://github.com/kaituoxu/Tacotron2/tree/master
 
+```
 Files:
 model.py
 train_taco.py/.sh
@@ -16,6 +17,6 @@ modal.py
 smoke_test.sh
 plots.py
 were written using Claude Code. I do not consider this part to be the focus of the project.
-
+```
 
 
