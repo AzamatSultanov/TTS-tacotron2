@@ -2,3 +2,5 @@
 data/
 wandb/
 work_dir/
+__pycache__
+pretrained_models
