@@ -10,7 +10,7 @@ https://github.com/kaituoxu/Tacotron2/tree/master
 Files:
 model.py
 train_taco.py/.sh
-were mostly copy-pasted from the sources above. Although I think I understand most of the code and the model's architecture, I wouldn't be able to write it myself.
+were mostly copy-pasted (except the encoder part) from the sources above. Although I think I understand most of the code and the model's architecture, I wouldn't be able to write it myself.
 
 Moreover, files:
 modal.py
